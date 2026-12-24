@@ -64,7 +64,7 @@ To understand and implement statistical concepts using Python and explore practi
 
 ## Author
 
-Shravya VD
+Varsha V
 
 ---
 
